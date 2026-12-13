@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
 
 <section class="features">
 
@@ -29,6 +29,7 @@
 
 <details>
 
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`0354460`](https://github.com/stdlib-js/stdlib/commit/03544604e86e759bb6eee8c15a0fab5fe3ff37e5) - **feat:** update error databases [(#14791)](https://github.com/stdlib-js/stdlib/pull/14791) _(by stdlib-bot)_
 -   [`2f5fb91`](https://github.com/stdlib-js/stdlib/commit/2f5fb91129fb7787bcc63275f1614ed736a7192b) - **feat:** update error databases [(#14544)](https://github.com/stdlib-js/stdlib/pull/14544) _(by stdlib-bot)_
 -   [`4a7014a`](https://github.com/stdlib-js/stdlib/commit/4a7014abdf3a44638091329640f9e8ec5bb54e93) - **feat:** update error databases [(#14312)](https://github.com/stdlib-js/stdlib/pull/14312) _(by stdlib-bot)_
